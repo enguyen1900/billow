@@ -1,0 +1,262 @@
+{
+  "hospital_id": "vumc",
+  "hospital_name": "Vanderbilt University Medical Center",
+  "synthetic": false,
+  "source_note": "Real published policy, read from the PDF by Claude (Opus) 2026-10-18; bills used with it are synthetic. Not affiliated with VUMC.",
+  "accessed": "2026-10-18",
+  "match_names": [
+    "Vanderbilt University Medical Center",
+    "Vanderbilt University Hospital",
+    "Monroe Carell Jr. Children's Hospital at Vanderbilt",
+    "Vanderbilt Psychiatric Hospital",
+    "Vanderbilt Wilson County Hospital",
+    "Vanderbilt Bedford Hospital",
+    "Vanderbilt Tullahoma-Harton Hospital"
+  ],
+  "exclude_names": [
+    "Vanderbilt Clarksville Hospital",
+    "Vanderbilt Stallworth Rehabilitation Hospital"
+  ],
+  "tiers": [
+    {
+      "id": "free_care",
+      "max_percent": 300,
+      "discount_percent": 100,
+      "label_en": "Free care (100% discount)",
+      "eligible": true,
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=8",
+        "page": 8,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "id": "discount",
+      "max_percent": 350,
+      "discount_percent": 85,
+      "label_en": "85% discount",
+      "eligible": true,
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=8",
+        "page": 8,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "id": "not_eligible",
+      "max_percent": null,
+      "discount_percent": 0,
+      "label_en": "Not eligible for the income tiers - catastrophic assistance may apply",
+      "eligible": false,
+      "other_route_en": "VUMC may still help through Catastrophic Financial Assistance if your unreimbursed VUMC medical bills in one year are more than your household's yearly income; you would still pay 15% to 30% of your yearly gross income (Appendix F).",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=9",
+        "page": 9,
+        "effective_date": "2026-07-01"
+      }
+    }
+  ],
+  "application_window": {
+    "days_from_statement": 240,
+    "text_template_en": "Apply by {date} if this is your first bill after leaving the hospital; if not, your deadline is earlier. VUMC's application period is 240 days after the first post-discharge billing statement.",
+    "service_template_en": "Apply by {date}. To be safe we counted 240 days from your date of service. VUMC counts 240 days from the first bill after you left the hospital, so your real deadline is this date or later.",
+    "citation": {
+      "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+      "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=3",
+      "page": 3,
+      "effective_date": "2026-07-01"
+    }
+  },
+  "documents": [
+    {
+      "id": "hospital_form",
+      "label_en": "VUMC's own Financial Assistance Application form (fill it in; this app never asks for your SSN)",
+      "required_if": "always",
+      "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-application-english.pdf",
+      "citation": {
+        "source": "VUMC Financial Assistance Application (English)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-application-english.pdf#page=1",
+        "page": 1,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "id": "tax_return",
+      "label_en": "Tax returns and supporting schedules for the previous 2 years",
+      "required_if": "files_tax_return",
+      "citation": {
+        "source": "VUMC Financial Assistance Application (English)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-application-english.pdf#page=1",
+        "page": 1,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "id": "pay_stubs",
+      "label_en": "Pay stubs for the most recent 3 months, and any Social Security, disability, W-2 or unemployment papers",
+      "required_if": "always",
+      "citation": {
+        "source": "VUMC Financial Assistance Application (English)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-application-english.pdf#page=1",
+        "page": 1,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "id": "proof_income",
+      "label_en": "If you have no current tax return: VUMC may accept a W-9, 1099, food stamp or disability award letters, other official government income documents, an employer letter, or one year of bank statements",
+      "required_if": "always",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=8",
+        "page": 8,
+        "effective_date": "2026-07-01"
+      }
+    }
+  ],
+  "coverage_period": {
+    "days_before_application": null,
+    "days_after_approval": null,
+    "text_en": "An approval covers your unpaid VUMC bills for eligible services, from the earliest one, until six months after the approval date.",
+    "citation": {
+      "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+      "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=4",
+      "page": 4,
+      "effective_date": "2026-07-01"
+    }
+  },
+  "conditions": [
+    {
+      "text_en": "VUMC's help is for uninsured patients and \"underinsured\" ones: insured patients whose care is \"noncovered\" or has \"limited benefit coverage\" under their plan. If your insurance covered this care, ask VUMC whether your deductible or copay qualifies.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=4",
+        "page": 4,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "Above 3.5 times the poverty guideline: VUMC may still help through Catastrophic Financial Assistance if your unreimbursed VUMC medical bills in one year are more than your household's yearly income.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=9",
+        "page": 9,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "With Catastrophic Financial Assistance you still pay part of the bill: from 15% of yearly gross income (income up to $50,000) to 30% (income over $100,000).",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=22",
+        "page": 22,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "Some services are not covered at all, for example cosmetic or other not medically necessary services, Vanderbilt Birth Center services, and transplant services for uninsured patients (except fulminant hepatic failure). See Appendix A.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=17",
+        "page": 17,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "VUMC staff decide each application case by case; the tiers above are the policy's income guidelines, not a promise.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=2",
+        "page": 2,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "VUMC counts as family: you, your married or common-law spouse (even if living elsewhere), and your children under 18 who live at home. Your household size may differ from what you typed.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=3",
+        "page": 3,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "VUMC tests adjusted gross income (AGI) from your tax return, for the current or prior year. This estimate used the yearly income you typed.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=8",
+        "page": 8,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "The deadline counts from the FIRST bill after you left the hospital. VUMC encourages applying within 120 days of that bill.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=9",
+        "page": 9,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "If you are enrolled in TennCare or another state Medicaid program, VUMC gives a 100% discount automatically.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=6",
+        "page": 6,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "VUMC also has an Alternate Charity Process (for example SNAP, WIC, homelessness, or TennCare spend-down) that does not need this application.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=7",
+        "page": 7,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "VUMC says the 85% discount is applied \"in percentage increments based upon income and family size\"; ask VUMC what your exact discount would be.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=8",
+        "page": 8,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "Not every provider in a VUMC building is covered; VUMC publishes a list of providers covered by this policy.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=5",
+        "page": 5,
+        "effective_date": "2026-07-01"
+      }
+    },
+    {
+      "text_en": "Vanderbilt Clarksville Hospital has different terms (Appendix C); this estimate does not cover it.",
+      "citation": {
+        "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+        "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=9",
+        "page": 9,
+        "effective_date": "2026-07-01"
+      }
+    }
+  ],
+  "rules_review_by": "2027-01-01",
+  "contacts": {
+    "phone": "(615) 936-3938",
+    "email": "financial.assistance@vumc.org",
+    "payment_plan_phone": "(615) 936-3938",
+    "citation": {
+      "source": "Vanderbilt University Medical Center Financial Assistance Policy (approved September 2026; tables effective 7/1/2026)",
+      "url": "https://www.vanderbilthealth.com/sites/default/files/2026-10/financial-assistance-policy-english.pdf#page=15",
+      "page": 15,
+      "effective_date": "2026-07-01"
+    }
+  }
+}

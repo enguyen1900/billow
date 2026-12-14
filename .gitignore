@@ -1,0 +1,21 @@
+# local cadence-hook state: per-machine counter, changes every prompt
+.claude/pm-cadence.json
+.claude/*.tmp
+.claude/drift-check.stamp
+# Synthea output (large, regenerable from seed; see .claude/project-memory/data.md)
+data/synthea/
+# copyrighted third-party worksheet PDF (Hackathons International), not needed in repo
+docs/The_Hacker_Toolkit_TEMPLATE_AND_EXAMPLES_ONLY.pdf
+__pycache__/
+*.pyc
+
+# local-only review artifacts (never deployed)
+review-screens/
+app/static/axe.min.js
+
+# secrets - never commit (audit 2 #19)
+*.pem
+*.key
+*.tfstate*
+*tfState*.json
+.env
